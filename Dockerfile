@@ -1,4 +1,4 @@
-FROM amazon/aws-otel-collector:v0.51.0@sha256:955e240b27d7fd3c7995fd937db4b963975948eb553f656d8c37a564e5b5e07d
+FROM amazon/aws-otel-collector:v0.52.0@sha256:3e59ab30359e7593c4d43e990284a18641b0ffdc6eda557142014e3739c66923
 
 ENV OTEL_LOG_LEVEL=INFO
 
